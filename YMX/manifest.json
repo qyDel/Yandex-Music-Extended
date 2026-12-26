@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Yandex Music Extended (YMX)",
+  "version": "0.1.0",
+  "description": "Дополнительный поиск музыкальных источников и встроенные официальные плееры для Яндекс Музыки.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://music.yandex.ru/*",
+    "https://soundcloud.com/*",
+    "https://w.soundcloud.com/*",
+    "https://open.spotify.com/*"
+  ],
+  "content_scripts": [{
+    "matches": ["https://music.yandex.ru/*"],
+    "js": ["content.js"],
+    "css": ["styles.css"],
+    "run_at": "document_idle"
+  }]
+}
