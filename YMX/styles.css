@@ -1,0 +1,23 @@
+#ymx-root { all: initial; font-family: Inter, Arial, sans-serif; color: #f5f5f5; }
+#ymx-root * { box-sizing: border-box; }
+#ymx-launcher { position:fixed; right:22px; bottom:22px; z-index:2147483646; width:54px; height:54px; border:0; border-radius:50%; background:#ffcc00; color:#171717; font:800 15px Inter,Arial; cursor:pointer; box-shadow:0 5px 24px #0008; }
+#ymx-panel { position:fixed; right:22px; bottom:88px; z-index:2147483647; width:min(390px,calc(100vw - 28px)); max-height:min(78vh,720px); overflow:auto; background:#202020; color:#f4f4f4; border:1px solid #444; border-radius:16px; box-shadow:0 12px 40px #000a; font:14px/1.45 Inter,Arial,sans-serif; }
+#ymx-panel[hidden] { display:none; }
+#ymx-header { display:flex; justify-content:space-between; align-items:center; padding:15px 17px; background:#292929; border-radius:16px 16px 0 0; }
+#ymx-header div { display:flex; gap:10px; align-items:baseline; }
+#ymx-header strong { color:#ffcc00; font-size:17px; }
+#ymx-header span,#ymx-panel footer,.ymx-hint { color:#aaa; font-size:11px; }
+#ymx-close { border:0; background:transparent; color:#ddd; font-size:25px; cursor:pointer; }
+.ymx-body { padding:16px; display:flex; flex-direction:column; gap:10px; }
+#ymx-panel label:not(.ymx-source) { font-weight:650; font-size:12px; }
+#ymx-panel input[type="search"],#ymx-panel input[type="url"] { width:100%; min-width:0; padding:11px 12px; border-radius:9px; border:1px solid #505050; background:#151515; color:#fff; font:13px Inter,Arial; }
+.ymx-search { display:flex; gap:7px; }
+.ymx-search button,.ymx-wide { border:0; border-radius:9px; background:#ffcc00; color:#171717; padding:0 13px; font-weight:700; cursor:pointer; min-height:38px; }
+.ymx-wide { width:100%; }
+#ymx-sources { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.ymx-source { display:flex; align-items:center; gap:8px; padding:9px; border-radius:8px; background:#2b2b2b; color:#eee; font-size:12px; }
+.ymx-source input { accent-color:#ffcc00; }
+#ymx-panel hr { width:100%; border:0; border-top:1px solid #444; margin:4px 0; }
+#ymx-player iframe { display:block; max-width:100%; }
+#ymx-status { min-height:16px; color:#d5c477; font-size:11px; }
+#ymx-panel footer { padding:10px 16px 14px; border-top:1px solid #383838; }
